@@ -1,6 +1,6 @@
 services:
   foodpollbot:
-    image: "lucaheitmann/foodpollbot:1.0.3-arm64"
+    image: "prpl3x/foodpollbot:1.0.3-arm64"
     restart: "always"
     environment:
       BOT_TOKEN: "CHANGE_ME" # Create a bot using @BotFather via Telegram
